@@ -1,0 +1,23 @@
+# Secrets - never commit
+config.toml
+data_pipeline/config.toml
+
+# Internal working notes (sanitized plan is published at docs/PLAN.md)
+PROGRESS.md
+/PLAN.md
+
+# Environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Bulk data outputs / raw archives / local caches
+engine/out/
+engine/demo_data/
+data_pipeline/out/
+data_pipeline/archive/
+data_pipeline/cache/
+
+# Local junk (never deleted, never published)
+junk/

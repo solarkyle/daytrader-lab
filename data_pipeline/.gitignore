@@ -1,0 +1,9 @@
+# Secrets -- never commit
+config.toml
+
+# Bulk data outputs / raw archives / caches
+out/
+archive/
+cache/
+__pycache__/
+*.parquet.tmp

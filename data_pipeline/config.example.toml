@@ -1,0 +1,22 @@
+# Copy this file to data_pipeline/config.toml and fill in real keys.
+# config.toml is gitignored (see data_pipeline/.gitignore) -- NEVER commit it.
+
+[massive]
+# Massive (ex-Polygon) -- https://massive.com dashboard after subscribing
+# to Stocks Starter ($29/mo). Flat files use S3-compatible credentials;
+# the REST API (grouped daily) uses api_key.
+access_key = ""      # S3 access key id
+secret_key = ""      # S3 secret key
+api_key = ""         # REST API key
+# Verified from https://massive.com/docs/flat-files/quickstart (2026-07-12):
+endpoint = "https://files.massive.com"
+bucket = "flatfiles"
+rest_base = "https://api.massive.com"
+
+[alpaca]
+# Alpaca -- https://app.alpaca.markets (free data plan is enough:
+# SIP historical minute bars 2016+, news back to 2015).
+key_id = ""
+secret_key = ""
+data_base = "https://data.alpaca.markets"
+feed = "sip"

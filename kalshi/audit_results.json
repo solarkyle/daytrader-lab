@@ -1,0 +1,92 @@
+{
+  "market_snapshots_span": {
+    "min_ts": 1777074244,
+    "max_ts": 1777135231,
+    "rows": 1573071,
+    "min_iso": "2026-04-24 23:44 UTC",
+    "max_iso": "2026-04-25 16:40 UTC",
+    "days": 0.71
+  },
+  "trades_span": {
+    "min_ts": 1777074179,
+    "max_ts": 1777135240,
+    "rows": 1139649,
+    "min_iso": "2026-04-24 23:42 UTC",
+    "max_iso": "2026-04-25 16:40 UTC",
+    "days": 0.71
+  },
+  "events_span": {
+    "min_ts": 1777074279,
+    "max_ts": 1777135245,
+    "rows": 48098,
+    "min_iso": "2026-04-24 23:44 UTC",
+    "max_iso": "2026-04-25 16:40 UTC",
+    "days": 0.71
+  },
+  "snapshots_per_day": [
+    {
+      "day": "2026-04-24",
+      "rows": 5138,
+      "tickers": 2569
+    },
+    {
+      "day": "2026-04-25",
+      "rows": 1567933,
+      "tickers": 3226
+    }
+  ],
+  "distinct_poll_ts": 654,
+  "poll_gaps_gt5min": [
+    {
+      "from": "2026-04-24 23:45 UTC",
+      "to": "2026-04-25 05:48 UTC",
+      "gap_min": 363.0
+    }
+  ],
+  "poll_delta_sec": {
+    "p50": 60,
+    "p90": 60,
+    "p99": 62,
+    "max": 21782
+  },
+  "distinct_tickers": 3491,
+  "snapshots_per_ticker_buckets": {
+    "300-999": 2366,
+    "10-59": 243,
+    "<10": 269,
+    "60-299": 613
+  },
+  "categories": [
+    {
+      "category": null,
+      "rows": 1573071,
+      "tickers": 3491
+    }
+  ],
+  "spread_dist": {
+    "n_valid_quote_rows": 1383898,
+    "p10": 1,
+    "p25": 2,
+    "p50": 4,
+    "p75": 9,
+    "p90": 29,
+    "p99": 80,
+    "share_le_2": 0.3757,
+    "share_le_3": 0.4642,
+    "share_le_5": 0.6085
+  },
+  "rows_without_two_sided_quote": 189173,
+  "trades_per_day": [
+    {
+      "day": "2026-04-24",
+      "trades": 8486,
+      "contracts": 1583398
+    },
+    {
+      "day": "2026-04-25",
+      "trades": 1131163,
+      "contracts": 185510765
+    }
+  ],
+  "null_last_price": 0
+}
